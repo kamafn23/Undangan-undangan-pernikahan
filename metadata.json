@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pernikahan Digital",
+  "description": "Undangan pernikahan digital interaktif dengan fitur RSVP, galeri foto, integrasi peta lokasi, pemutar musik latar yang elegan, dan buku tamu digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

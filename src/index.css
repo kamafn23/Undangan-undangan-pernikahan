@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=Great+Vibes&family=Cinzel:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-cinzel: 'Cinzel', serif;
+  
+  --color-gold-50: #fbf7ee;
+  --color-gold-100: #f5e9d3;
+  --color-gold-200: #ead2a4;
+  --color-gold-300: #dfb974;
+  --color-gold-400: #d4a045;
+  --color-gold-500: #bc822b;
+  --color-gold-600: #a26b20;
+  --color-gold-700: #88551a;
+  --color-gold-800: #6e4115;
+  --color-gold-900: #573111;
+  
+  --color-wedding-rose: #e11d48; /* More vibrant rose like the design (rose-500) */
+  --color-wedding-rose-light: #fff1f2; /* rose-50 */
+  --color-wedding-navy: #0f172a; /* slate-900 */
+  --color-wedding-bg: #f8f5f2; /* From the design template */
+}
+
+/* Custom elegant animations */
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes scale-up-down {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}
+
+.animate-scale-slow {
+  animation: scale-up-down 8s ease-in-out infinite;
+}
+
+/* Hide scrollbar for guestbook feed and other carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Elegant glassmorphism classes from Frosted Glass theme */
+.glass-card {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.glass-card-dense {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.glass-card-dark {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
